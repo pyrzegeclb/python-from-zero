@@ -1,5 +1,5 @@
 # ============================================================
-# PROBLEM 3: DAİRENİN ALANINI VE ÇEVRESİNİ HESAPLAMA (GELİŞTİRİLMİŞ)
+# PROBLEM 3: DAİRENİN ALANINI VE ÇEVRESİNİ HESAPLAMA
 # ============================================================
 
 # Alan   : π x r²
@@ -17,7 +17,7 @@ yaricap = float(yaricap)
 alan = pi * yaricap ** 2
 cevre = 2 * pi * yaricap
 
-print(f'Alan = {alan:.2f}')
+print('Alan =', alan)
 
 # \n sayesinde çevre değeri bir alt satırda yazdırılır.
-print(f'Çevre = \n {cevre:.2f}')
+print('Çevre = \n', cevre)
